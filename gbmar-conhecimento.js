@@ -1,7 +1,7 @@
 /* Base editorial pública. Sem conteúdo de contas ou arquivos restritos. */
 (function(root){
  const data={
-  "version": "3.0.0",
+  "version": "3.1.0",
   "reviewed": "2026-10-19",
   "scope": "Orientação local por serviço e intenção; fontes revisadas e limites de acesso explícitos.",
   "entries": [
@@ -355,7 +355,7 @@
         "modelos do servico diario",
         "relatorio diario"
       ],
-      "summary": "A pasta reúne modelos do serviço diário cadastrados para a contingência do SEI de 09 a 12/10/2026.",
+      "summary": "A pasta reúne modelos do serviço diário cadastrados para a contingência do SEI de 09 a 12/10/2026, mantidos como registro histórico.",
       "steps": [
         "Confira com a unidade qual orientação de contingência está vigente.",
         "Abra a pasta com a conta autorizada.",
@@ -363,7 +363,7 @@
       ],
       "limit": "A indicação de 09–12/10/2026 é histórica. Ela não comprova indisponibilidade atual nem prorrogação da orientação.",
       "access": "Pasta do Google Drive sujeita a permissão.",
-      "evidence": "Descrição cadastrada na Central; conteúdo interno não consultado.",
+      "evidence": "Descrição cadastrada na Central revisada em 15/12/2026; conteúdo interno não consultado.",
       "faqs": [],
       "names": [
         "contingencia sei",
@@ -815,11 +815,12 @@
       "steps": [
         "Abra o Prime Frota.",
         "Na área Empresa Cliente, preencha código do cliente, login e senha diretamente no portal.",
-        "Após entrar, consulte os registros disponíveis ao seu perfil."
+        "Após entrar, consulte os registros disponíveis ao seu perfil.",
+        "Se a senha expirar ou o usuário bloquear, use “Esqueci minha senha” no portal."
       ],
       "limit": "Não vejo saldos, cartões ou abastecimentos e não libero créditos.",
       "access": "O portal solicita código do cliente, login e senha.",
-      "evidence": "Tela pública de acesso e recuperação do Prime consultada em 19/10/2026.",
+      "evidence": "Tela pública de acesso e recuperação do Prime consultada em 15/12/2026.",
       "faqs": [
         {
           "q": [
@@ -828,7 +829,7 @@
             "Prime bloqueado",
             "Prime primeira senha"
           ],
-          "a": "Na tela do Prime Frota, use “Esqueci minha senha”. O portal solicita código do cliente, usuário e e-mail cadastrado, e envia as instruções por e-mail. Se o primeiro acesso não funcionar, procure o assessor do contrato. Não informe esses dados neste chat.",
+          "a": "Na tela do Prime Frota, use “Esqueci minha senha”. O portal solicita código do cliente, usuário e e-mail cadastrado, e envia as instruções por e-mail. O portal informa bloqueio automático após 7 tentativas incorretas. Se o primeiro acesso não funcionar, procure o assessor do contrato. Não informe esses dados neste chat.",
           "id": "prime-1",
           "basis": "base_revisada"
         },
@@ -840,6 +841,17 @@
           "a": "A área Empresa Cliente solicita código do cliente, login e senha. Preencha-os somente no portal. Este assistente não conhece suas credenciais.",
           "id": "prime-2",
           "basis": "base_revisada"
+        },
+        {
+          "q": [
+            "Prime bloqueado depois de tentativas",
+            "Captcha no Prime",
+            "Senha do Prime expirou",
+            "Regras da senha do Prime"
+          ],
+          "a": "A tela pública do Prime informa que a senha expira a cada 2 meses, que após 3 tentativas inválidas o sistema exibe um captcha e que após 7 tentativas incorretas o usuário é bloqueado automaticamente. Para recuperar, use “Esqueci minha senha” com código do cliente, usuário e e-mail cadastrado, diretamente no portal. Não informe esses dados neste chat.",
+          "id": "prime-3",
+          "basis": "base_revisada"
         }
       ],
       "names": [
@@ -847,7 +859,7 @@
         "prime frota"
       ],
       "audience": "Usuários autorizados da gestão de frota e abastecimento.",
-      "reviewed": "2026-10-19",
+      "reviewed": "2026-12-15",
       "reviewScope": "tela_publica",
       "requirements": [
         "Abra o endereço cadastrado na Central.",
@@ -855,8 +867,8 @@
       ],
       "evidenceDetails": {
         "kind": "tela_publica",
-        "date": "2026-10-19",
-        "description": "Tela pública de acesso e recuperação do Prime consultada em 19/10/2026.",
+        "date": "2026-12-15",
+        "description": "Tela pública de acesso e recuperação do Prime consultada em 15/12/2026.",
         "contentRead": true,
         "authenticatedContentRead": false
       },
@@ -865,8 +877,8 @@
         "audience": "Usuários autorizados da gestão de frota e abastecimento.",
         "permissions": "O portal solicita código do cliente, login e senha. A Central e o assistente não concedem permissões.",
         "write": "Este assistente não altera Prime Frota, não envia solicitações e não opera contas. Utilize o serviço oficial com o perfil autorizado.",
-        "trouble": "Confira os dados da área Empresa Cliente no próprio Prime Frota. Para senha esquecida ou usuário bloqueado, a tela oferece “Esqueci minha senha”. Se isso não resolver, procure o assessor do contrato, conforme orientação pública do portal.",
-        "recovery": "Use “Esqueci minha senha” na tela do Prime Frota. Preencha código do cliente, usuário e e-mail cadastrado diretamente no portal. As instruções são enviadas ao e-mail validado pelo sistema. Se houver dificuldade, o portal orienta procurar o assessor do contrato.",
+        "trouble": "Confira os dados da área Empresa Cliente no próprio Prime Frota. A tela pública informa captcha após 3 tentativas inválidas e bloqueio automático após 7 tentativas incorretas. Para senha esquecida, expirada ou usuário bloqueado, use “Esqueci minha senha”. Se isso não resolver, procure o assessor do contrato, conforme orientação pública do portal.",
+        "recovery": "Use “Esqueci minha senha” na tela do Prime Frota. Preencha código do cliente, usuário e e-mail cadastrado diretamente no portal. As instruções são enviadas ao e-mail validado pelo sistema. A tela pública informa captcha após 3 tentativas inválidas e bloqueio automático após 7 tentativas incorretas; a senha expira a cada 2 meses. Se houver dificuldade, o portal orienta procurar o assessor do contrato.",
         "recoveryMissing": "Continuamos na recuperação do Prime Frota.\n\nVerificação geral: confira spam/lixo eletrônico e se você está consultando o e-mail cadastrado. O Prime informa que valida esse endereço antes de enviar as instruções. Se a mensagem não chegar ou o cadastro estiver incorreto, procure o assessor do contrato. A fonte consultada não informa prazo de entrega; não posso prometer um tempo de espera.",
         "support": "A tela pública do Prime orienta procurar o assessor do contrato. Não há nome ou contato desse assessor cadastrado nesta base."
       },
@@ -913,38 +925,38 @@
         "telematica",
         "gestao da secao"
       ],
-      "summary": "A Central apresenta o site da STSGT como projeto em desenvolvimento, com previsão cadastrada de conclusão em 15/11/2026.",
+      "summary": "O site da STSGT apresenta a organização da seção em um painel com frota e manutenção, processos e prazos e arquivo de conversas da STC. A apresentação é aberta; processos, mensagens e registros internos exigem login e autorização.",
       "steps": [
         "Abra o site da STSGT pelo atalho.",
-        "Confira os recursos efetivamente disponíveis.",
-        "Para registros oficiais, utilize a fonte indicada pela unidade."
+        "Na apresentação, escolha a área desejada e acesse o painel.",
+        "Para processos, mensagens e registros internos, entre com a conta autorizada."
       ],
-      "limit": "A previsão cadastrada não garante entrega nem funcionamento de todos os recursos. Não leio o banco desse site.",
-      "access": "A disponibilidade depende do site de destino.",
-      "evidence": "Descrição cadastrada na Central; conteúdo interno não consultado.",
+      "limit": "Não leio o banco nem os registros internos desse site. A apresentação pública não confirma dados atuais de frota ou processos.",
+      "access": "Apresentação pública; áreas internas exigem login e autorização.",
+      "evidence": "Página pública de apresentação do site da STSGT consultada em 15/12/2026; conteúdo autenticado não consultado.",
       "faqs": [],
       "names": [
         "site da stsgt",
         "site stsgt"
       ],
       "audience": "Usuários dos serviços da STSGT conforme os recursos publicados.",
-      "reviewed": "2026-10-19",
-      "reviewScope": "descricao_da_central",
+      "reviewed": "2026-12-15",
+      "reviewScope": "pagina_publica",
       "requirements": [
         "Abra o endereço cadastrado na Central.",
-        "A disponibilidade depende do site de destino."
+        "Apresentação pública; áreas internas exigem login e autorização."
       ],
       "evidenceDetails": {
-        "kind": "descricao_da_central",
-        "date": "2026-10-19",
-        "description": "Descrição cadastrada na Central; conteúdo interno não consultado.",
-        "contentRead": false,
+        "kind": "pagina_publica",
+        "date": "2026-12-15",
+        "description": "Página pública de apresentação do site da STSGT consultada em 15/12/2026; conteúdo autenticado não consultado.",
+        "contentRead": true,
         "authenticatedContentRead": false
       },
       "replies": {
-        "current": "A previsão cadastrada não garante entrega nem funcionamento de todos os recursos. Não leio o banco desse site.",
+        "current": "A apresentação pública mostra as áreas do painel, mas não confirma dados atuais. Para registros internos, acesse o painel com a conta autorizada.",
         "audience": "Usuários dos serviços da STSGT conforme os recursos publicados.",
-        "permissions": "A disponibilidade depende do site de destino. A Central e o assistente não concedem permissões.",
+        "permissions": "Apresentação pública; áreas internas exigem login e autorização. A Central e o assistente não concedem permissões.",
         "write": "Este assistente não altera Site · STSGT, não envia solicitações e não opera contas. Utilize o serviço oficial com o perfil autorizado.",
         "trouble": "Orientação geral de acesso: confira o endereço e a conexão. Se o portal pedir autenticação, use somente sua conta autorizada. Persistindo a falha, procure o suporte responsável pelo serviço."
       },
@@ -1061,15 +1073,15 @@
         "defeito",
         "potencia"
       ],
-      "summary": "O atalho específico de controle de viaturas e embarcações ainda está em preparação. Para consulta do serviço, use o Mapa de Força GBMar; para controles da seção, a planilha STSGT/SMO.",
+      "summary": "O controle de viaturas e embarcações é consultado no painel da STSGT, que reúne histórico dos meios, condições registradas e acompanhamento de revisões. Para a situação do serviço, use também o Mapa de Força GBMar.",
       "steps": [
-        "Abra a fonte de controle indicada pela unidade.",
+        "Abra o painel da STSGT pelo atalho.",
         "Localize a identificação da viatura ou embarcação e a data do registro.",
         "Confirme a situação com a STSGT antes do emprego."
       ],
       "limit": "Não posso confirmar funcionamento, baixas ou manutenção de um meio específico.",
-      "access": "Consulte o endereço indicado. Algumas funções podem exigir identificação.",
-      "evidence": "Descrição cadastrada na Central; conteúdo interno não consultado.",
+      "access": "Apresentação pública; registros internos exigem login e autorização.",
+      "evidence": "Página pública de apresentação do site da STSGT consultada em 15/12/2026; conteúdo autenticado não consultado.",
       "faqs": [
         {
           "q": [
@@ -1086,25 +1098,25 @@
         "viaturas e embarcacoes"
       ],
       "audience": "Responsáveis pela consulta e pelo controle dos meios da unidade.",
-      "reviewed": "2026-10-19",
-      "reviewScope": "sem_link",
+      "reviewed": "2026-12-15",
+      "reviewScope": "pagina_publica",
       "requirements": [
         "Abra o endereço cadastrado na Central.",
-        "Consulte o endereço indicado. Algumas funções podem exigir identificação."
+        "Apresentação pública; registros internos exigem login e autorização."
       ],
       "evidenceDetails": {
-        "kind": "sem_link",
-        "date": "2026-10-19",
-        "description": "Descrição cadastrada na Central; conteúdo interno não consultado.",
-        "contentRead": false,
+        "kind": "pagina_publica",
+        "date": "2026-12-15",
+        "description": "Página pública de apresentação do site da STSGT consultada em 15/12/2026; conteúdo autenticado não consultado.",
+        "contentRead": true,
         "authenticatedContentRead": false
       },
       "replies": {
-        "current": "Não confirmo a situação atual de viatura, MSA ou BIS. Confira a identificação do meio e a data do registro no Mapa de Força GBMar e nos controles da STSGT/SMO.",
+        "current": "Não confirmo a situação atual de viatura, MSA ou BIS. Confira a identificação do meio e a data do registro no painel da STSGT e no Mapa de Força GBMar.",
         "audience": "Responsáveis pela consulta e pelo controle dos meios da unidade.",
         "permissions": "Consulte o endereço indicado. Algumas funções podem exigir identificação. A Central e o assistente não concedem permissões.",
         "write": "Este assistente não altera Viaturas e embarcações, não envia solicitações e não opera contas. Utilize o serviço oficial com o perfil autorizado.",
-        "trouble": "O atalho ainda não foi cadastrado. Consulte o responsável pela unidade para obter a fonte vigente."
+        "trouble": "Confira o endereço e a conexão. Se o painel pedir autenticação, use somente sua conta autorizada; persistindo a falha, procure a STSGT."
       },
       "questions": [
         {
@@ -1138,40 +1150,41 @@
         "incremento de saldo",
         "controle de combustivel"
       ],
-      "summary": "O espaço para controle de combustível ainda está “Em breve”. O acesso ativo para gestão de abastecimento é o Prime Frota.",
+      "summary": "O abastecimento é gerido no Prime Frota, destino ativo da Central para consulta de saldos e gestão de abastecimento com perfil autorizado.",
       "steps": [
+        "Abra o Prime Frota pelo atalho.",
         "Consulte o saldo no Prime Frota com perfil autorizado.",
         "Registre a necessidade conforme a rotina da unidade.",
         "Confirme com a STSGT o procedimento aplicável à solicitação."
       ],
       "limit": "Não aprovo nem efetuo transferências ou incrementos de crédito.",
-      "access": "Consulte o endereço indicado. Algumas funções podem exigir identificação.",
-      "evidence": "Descrição cadastrada na Central; conteúdo interno não consultado.",
+      "access": "O portal do Prime solicita código do cliente, login e senha.",
+      "evidence": "Tela pública de acesso e recuperação do Prime consultada em 15/12/2026.",
       "faqs": [],
       "names": [
         "controle de combustivel",
         "incremento de saldo"
       ],
       "audience": "Responsáveis pelo controle e solicitação de combustível.",
-      "reviewed": "2026-10-19",
-      "reviewScope": "sem_link",
+      "reviewed": "2026-12-15",
+      "reviewScope": "tela_publica",
       "requirements": [
         "Abra o endereço cadastrado na Central.",
-        "Consulte o endereço indicado. Algumas funções podem exigir identificação."
+        "O portal do Prime solicita código do cliente, login e senha."
       ],
       "evidenceDetails": {
-        "kind": "sem_link",
-        "date": "2026-10-19",
-        "description": "Descrição cadastrada na Central; conteúdo interno não consultado.",
-        "contentRead": false,
+        "kind": "tela_publica",
+        "date": "2026-12-15",
+        "description": "Tela pública de acesso e recuperação do Prime consultada em 15/12/2026.",
+        "contentRead": true,
         "authenticatedContentRead": false
       },
       "replies": {
-        "current": "Não aprovo nem efetuo transferências ou incrementos de crédito.",
+        "current": "Não aprovo nem efetuo transferências ou incrementos de crédito. Consulte saldos e registros no Prime Frota com o perfil autorizado.",
         "audience": "Responsáveis pelo controle e solicitação de combustível.",
-        "permissions": "Consulte o endereço indicado. Algumas funções podem exigir identificação. A Central e o assistente não concedem permissões.",
+        "permissions": "O portal do Prime solicita código do cliente, login e senha. A Central e o assistente não concedem permissões.",
         "write": "Este assistente não altera Controle de combustível, não envia solicitações e não opera contas. Utilize o serviço oficial com o perfil autorizado.",
-        "trouble": "O atalho ainda não foi cadastrado. Consulte o responsável pela unidade para obter a fonte vigente."
+        "trouble": "Confira os dados da área Empresa Cliente no Prime Frota. A tela pública informa captcha após 3 tentativas inválidas e bloqueio após 7 tentativas incorretas; para recuperar o acesso, use “Esqueci minha senha” no portal."
       },
       "questions": [
         {
@@ -1208,40 +1221,40 @@
         "ordem de servico",
         "os de manutencao"
       ],
-      "summary": "A Central reservou um atalho para manutenção e ordens de serviço, ainda sem destino ativo.",
+      "summary": "A manutenção e as revisões dos meios são acompanhadas no painel da STSGT, que reúne histórico, condições registradas e acompanhamento de revisões.",
       "steps": [
-        "Consulte o controle da STSGT/SMO.",
+        "Abra o painel da STSGT pelo atalho.",
         "Verifique a identificação do meio, o registro do problema e a ordem de serviço existente.",
         "Confirme o andamento com o setor responsável."
       ],
       "limit": "Não diagnostico falhas nem abro ordens de serviço. O registro depende do procedimento da unidade.",
-      "access": "Consulte o endereço indicado. Algumas funções podem exigir identificação.",
-      "evidence": "Descrição cadastrada na Central; conteúdo interno não consultado.",
+      "access": "Apresentação pública; registros internos exigem login e autorização.",
+      "evidence": "Página pública de apresentação do site da STSGT consultada em 15/12/2026; conteúdo autenticado não consultado.",
       "faqs": [],
       "names": [
         "manutencao",
         "ordens de servico"
       ],
       "audience": "Responsáveis pelo acompanhamento de manutenção.",
-      "reviewed": "2026-10-19",
-      "reviewScope": "sem_link",
+      "reviewed": "2026-12-15",
+      "reviewScope": "pagina_publica",
       "requirements": [
         "Abra o endereço cadastrado na Central.",
-        "Consulte o endereço indicado. Algumas funções podem exigir identificação."
+        "Apresentação pública; registros internos exigem login e autorização."
       ],
       "evidenceDetails": {
-        "kind": "sem_link",
-        "date": "2026-10-19",
-        "description": "Descrição cadastrada na Central; conteúdo interno não consultado.",
-        "contentRead": false,
+        "kind": "pagina_publica",
+        "date": "2026-12-15",
+        "description": "Página pública de apresentação do site da STSGT consultada em 15/12/2026; conteúdo autenticado não consultado.",
+        "contentRead": true,
         "authenticatedContentRead": false
       },
       "replies": {
-        "current": "Não diagnostico falhas nem abro ordens de serviço. O registro depende do procedimento da unidade.",
+        "current": "Não diagnostico falhas nem abro ordens de serviço. Confira o andamento no painel da STSGT, com a conta autorizada.",
         "audience": "Responsáveis pelo acompanhamento de manutenção.",
-        "permissions": "Consulte o endereço indicado. Algumas funções podem exigir identificação. A Central e o assistente não concedem permissões.",
+        "permissions": "Apresentação pública; registros internos exigem login e autorização. A Central e o assistente não concedem permissões.",
         "write": "Este assistente não altera Manutenção e ordens de serviço, não envia solicitações e não opera contas. Utilize o serviço oficial com o perfil autorizado.",
-        "trouble": "O atalho ainda não foi cadastrado. Consulte o responsável pela unidade para obter a fonte vigente."
+        "trouble": "Confira o endereço e a conexão. Se o painel pedir autenticação, use somente sua conta autorizada; persistindo a falha, procure a STSGT."
       },
       "questions": [
         {
