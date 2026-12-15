@@ -17,7 +17,7 @@ const cases=[
  ['oficial de operações SAQ','saq'],['diretrizes operacionais','diretrizes'],['NGA','nga'],['contatos institucionais','contatos'],['Intranet','intranet'],['minha escala','ese'],['ESE','ese'],['SCA','sca'],['AVCB','sac'],['atendimento ao público','sac']
 ];
 for(const [q,id] of cases)test(q,()=>{ai.reset();const r=ai.answer(q);assert(r.topics.includes(id),JSON.stringify({q,topics:r.topics,ranking:ai.rank(q).slice(0,3).map(x=>[x.entry.id,x.score]),text:r.text}));});
-test('27 entradas vinculadas',()=>{assert.equal(catalog.length,27);assert.equal(ai.entries.length,27);assert.equal(ai.entries.filter(e=>!e.pending).length,21);});
+test('27 entradas vinculadas',()=>{assert.equal(catalog.length,27);assert.equal(ai.entries.length,27);assert.equal(ai.entries.filter(e=>!e.pending).length,24);});
 test('nenhuma URL insegura',()=>assert(ai.entries.every(e=>!e.url||e.url.startsWith('https://'))));
 test('sem salto para tema antigo',()=>{ai.answer('Prime Frota');assert(ai.answer('BGE').topics.includes('bge'));});
 test('followup como entro',()=>{ai.reset();ai.answer('Prime Frota');assert(ai.answer('como entro?').topics.includes('prime'));});
@@ -39,4 +39,8 @@ test('bloqueio rede CSP',()=>assert(html.includes("connect-src 'none'")));
 test('sem clientes de rede ou persistência',()=>{for(const name of ['gbmar-assistente.js','gbmar-motor.js','gbmar-conhecimento.js','gbmar-video.js'])assert(!/\b(fetch\s*\(|XMLHttpRequest|WebSocket|sendBeacon|localStorage|sessionStorage|indexedDB|https?:\/\/api\.)/.test(fs.readFileSync(require('node:path').join(__dirname,'..',name),'utf8')),name);});
 test('vídeo limita extensão e linhas',()=>{const v=require('../gbmar-video.js');const pages=v.splitSlides('Orientação para consultar os sistemas da Central. '.repeat(100));assert(pages.length<=5);assert(pages.every(p=>p.length<=6&&p.every(line=>line.length<=48)));});
 test('busca principal não esconde assistente',()=>assert(!html.includes("document.querySelectorAll('section')")));
+test('v3.1 prime regras de senha',()=>{ai.reset();assert.match(ai.answer('Prime bloqueado depois de tentativas').text,/bloqueado automaticamente|captcha/i);});
+test('v3.1 site stsgt atual',()=>{ai.reset();const r=ai.answer('Site da STSGT');assert(r.topics.includes('stsgt'));assert(!/15\/11\/2026/.test(r.text),r.text);});
+test('v3.1 busca com estado vazio',()=>{assert(html.includes('search-status')&&html.includes('Nenhum link encontrado'));});
+test('v3.1 versoes',()=>{assert.equal(kb.version,'3.1.0');assert(html.includes('v=3.1.0'));});
 console.log(passed+' verificações aprovadas de '+total+' previstas.');

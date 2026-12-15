@@ -1,6 +1,6 @@
 # GBMar · Central de Links
 
-Central estática publicada no GitHub Pages. Assistente **GBMar IA v3**, com base editorial de 27 serviços (21 links ativos e 6 espaços em preparação).
+Central estática publicada no GitHub Pages. Assistente **GBMar IA v3.1**, com base editorial de 27 serviços (24 links ativos e 3 espaços em preparação).
 
 ## Funcionamento e custo das respostas
 
@@ -18,6 +18,14 @@ Central estática publicada no GitHub Pages. Assistente **GBMar IA v3**, com bas
 A área **Ler texto** aceita até 30.000 caracteres ou TXT de até 128 KB (também limitado a 30.000 caracteres). O resumo é extrativo (`gbmar-leitura.js`): mostra trechos literais com linhas e intervalos verificáveis, sem acrescentar informação externa. Preserva condições e exceções próximas. Datas, quantidades e conectivos condicionais são destacados; um botão seleciona o trecho na origem. Perguntas que alegam valores ausentes não recebem confirmação. Uma pergunta opcional filtra os trechos por assunto. Não lê imagens, PDFs, documentos externos ou conteúdo autenticado.
 
 A área **Sobre e fontes** lista todos os serviços, a origem da orientação e os limites de leitura. Não foram copiados dados operacionais internos, saldos, senhas, escalas ou células das planilhas.
+
+## Revisão das fontes — 15/12/2026
+
+- Prime Frota: tela pública de acesso reconsultada, com regras atuais de senha (expiração em 2 meses, captcha após 3 tentativas inválidas e bloqueio automático após 7 tentativas incorretas) incorporadas à ficha e aos testes.
+- Site da STSGT: página pública de apresentação consultada; o painel reúne frota e manutenção, processos e prazos e conversas da STC, com áreas internas mediante login. A previsão de conclusão de 15/11/2026 foi retirada.
+- Links públicos principais reverificados: mapas, marés, CPRH, APAC, Prime, site da STSGT, SEI, BGE, Intranet, Mapa de Força institucional, ESE, SCA, SIGPAD, SOGo e SACBM/Online resolveram para os destinos esperados. Pastas e planilhas não foram abertas.
+- Contingência do SEI de 09–12/10/2026 mantida como registro histórico, sem afirmação de vigência.
+- Viaturas, combustível e manutenção passaram a apontar para destinos já publicados (painel da STSGT e Prime Frota). Diretrizes, NGA e contatos institucionais seguem aguardando documento oficial autorizado.
 
 ## Revisão das fontes — 19/10/2026
 
@@ -44,6 +52,6 @@ As referências externas estão nos próprios cartões da Central. As descriçõ
 
 ## Validação desta versão
 
-84 verificações anteriores e 202 novas passaram. Nos 20 cenários comparativos, a v2 atendeu a 6 e a v3 a 20. Este resultado se limita ao conjunto de teste, não mede precisão geral. Consulte [VALIDACAO_V3.md](docs/VALIDACAO_V3.md). Teste da geração de vídeo com APIs simuladas cobre conclusão, cancelamento, erro e encerramento dos recursos; não comprova codecs reais.
+Na v3.1, 88 verificações do assistente e 206 verificações de qualidade passaram, além do teste de vídeo com APIs simuladas (conclusão, cancelamento, erro e encerramento dos recursos; não comprova codecs reais). Os 24 cenários de qualidade incluem bloqueio e captcha do Prime, site da STSGT sem previsão vencida, viaturas no painel da STSGT e combustível no Prime. Este resultado se limita ao conjunto de teste, não mede precisão geral. Consulte [VALIDACAO_V3_1.md](docs/VALIDACAO_V3_1.md); o histórico da v3 permanece em [VALIDACAO_V3.md](docs/VALIDACAO_V3.md).
 
 A sintaxe JavaScript e a integridade dos arquivos foram verificadas. O painel usa `gbmar-layout.js` para adaptar sua altura ao viewport visual e ao teclado virtual, com fallback CSS. A geometria foi testada em cinco tamanhos; confirmação em aparelho físico e outros navegadores continua necessária. O recurso de vídeo tem fallback para guia visual quando não há suporte. A interface publicada e a geração/reprodução real de WEBM foram verificadas no Chrome em 20/10/2026. Resultados e limitações: [QA_NAVEGADOR_V3.md](docs/QA_NAVEGADOR_V3.md).
